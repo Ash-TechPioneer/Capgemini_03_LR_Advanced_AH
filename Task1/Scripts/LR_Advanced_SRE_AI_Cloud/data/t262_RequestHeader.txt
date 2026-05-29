@@ -1,0 +1,19 @@
+POST /jpetstore/rb_bf32608msb?sc=2&ty=js&pv=4&ai=ea7c4b59f27d43eb&en=f4o018pw&cr=1779531483296&av=1.337.9&cy=event&bc=2216558570&co=snappy&si=v_4_srv_7_sn_E805BEEE0CE77C22F4D68765C7656C5F_perc_100000_ol_0_mul_1_app-3Aea7c4b59f27d43eb_1&st=1779691977039&ss=1&qc=1969368713&end=1 HTTP/1.1
+Host: localhost:8080
+Connection: keep-alive
+Content-Length: 1860
+sec-ch-ua: "Not?A_Brand";v="8", "Chromium";v="108"
+sec-ch-ua-platform: "Windows"
+sec-ch-ua-mobile: ?0
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+Content-Type: text/plain
+Accept: */*
+Origin: http://localhost:8080
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: empty
+Referer: http://localhost:8080/jpetstore/actions/Order.action?newOrder=&confirmed=true
+Accept-Encoding: gzip, deflate, br
+Accept-Language: en-US,en;q=0.9
+Cookie: JSESSIONID=3C0537D0CD02DE9C099BB055DEF5C4F7; dtCookief4o018pw=v_4_srv_7_sn_E805BEEE0CE77C22F4D68765C7656C5F_perc_100000_ol_0_mul_1_app-3Aea7c4b59f27d43eb_1; rxVisitorf4o018pw=17796917941057P22AJV1Q9SSHU88I5MBIADBIVMS73R6; rxvtf4o018pw=1779693760356|1779691794107; dtPCf4o018pw=7$91960304_539h-vHMDBBDCBPRKMCFMCJFSHPWHIBMKMVMVC-0e0; dtSaf4o018pw=true%7CC%7C-1%7CReturn%20to%20Main%20Menu%7C-%7C1779691976968%7C91960304_539%7Chttp%3A%2F%2Flocalhost%3A8080%2Fjpetstore%2Factions%2FOrder.action%3FnewOrder%3D%26confirmed%3Dtrue%7C%7C%7C%7C
+

@@ -1,0 +1,11 @@
+[t42]
+FileName1=t42.json
+URL1=https://update.googleapis.com/service/update2/json?cup2key=12:DT2EuEkBs7gB2HQPxuEPnNkdYtAdXqBaInaLb0lyhwQ&cup2hreq=a0c4a415aeda49e23716ea6447da7b3971bf9c2752fd9662539b25d4d27660ea
+Total=1
+RequestHeaderFile=t42_RequestHeader.txt
+RequestBodyFile=t42_RequestBody.txt
+ResponseHeaderFile=t42_ResponseHeader.txt
+ContentType=application/json
+SnapshotXmlFile=snapshot_42.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

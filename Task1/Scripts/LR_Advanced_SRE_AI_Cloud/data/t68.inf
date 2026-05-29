@@ -1,0 +1,13 @@
+[t68]
+FileName1=t68.txt
+URL1=http://localhost:8080/jpetstore/rb_bf32608msb?sc=2&ty=js&pv=4&ai=ea7c4b59f27d43eb&en=f4o018pw&cr=1779531483296&av=1.337.9&cy=event&bc=2793606722&co=snappy&si=v_4_srv_8_sn_E7FEF14A0C17A8117E5467850A0EF778_perc_100000_ol_0_mul_1_app-3Aea7c4b59f27d43eb_1&st=1779617636708&ss=1&qc=819451909&end=1
+Total=2
+RequestHeaderFile=t68_RequestHeader.txt
+RequestBodyFile=t68_RequestBody.txt
+ResponseHeaderFile=t68_ResponseHeader.txt
+ContentType=text/plain
+SnapshotXmlFile=snapshot_68.xml
+FileName2=t68_dog2.gif
+URL2=http://localhost:8080/jpetstore/images/dog2.gif
+[ProtocolInfo]
+ProtocolId=QTWeb

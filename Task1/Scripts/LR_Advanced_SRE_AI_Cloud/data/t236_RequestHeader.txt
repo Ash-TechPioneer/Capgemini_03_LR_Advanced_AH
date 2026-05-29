@@ -1,0 +1,18 @@
+GET /jpetstore/actions/Cart.action?addItemToCart=&workingItemId=EST-20 HTTP/1.1
+Host: localhost:8080
+Connection: keep-alive
+sec-ch-ua: "Not?A_Brand";v="8", "Chromium";v="108"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.9
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Referer: http://localhost:8080/jpetstore/actions/Catalog.action?viewProduct=&productId=FI-FW-02
+Accept-Encoding: gzip, deflate, br
+Accept-Language: en-US,en;q=0.9
+Cookie: JSESSIONID=3C0537D0CD02DE9C099BB055DEF5C4F7; dtCookief4o018pw=v_4_srv_7_sn_E805BEEE0CE77C22F4D68765C7656C5F_perc_100000_ol_0_mul_1_app-3Aea7c4b59f27d43eb_1; rxVisitorf4o018pw=17796917941057P22AJV1Q9SSHU88I5MBIADBIVMS73R6; rxvtf4o018pw=1779693734320|1779691794107; dtPCf4o018pw=7$91934265_571h-vHMDBBDCBPRKMCFMCJFSHPWHIBMKMVMVC-0e0; dtSaf4o018pw=true%7CC%7C-1%7CAdd%20to%20Cart%7C-%7C1779691935871%7C91934265_571%7Chttp%3A%2F%2Flocalhost%3A8080%2Fjpetstore%2Factions%2FCatalog.action%3FviewProduct%3D%26productId%3DFI-FW-02%7C%7C%7C%7C
+

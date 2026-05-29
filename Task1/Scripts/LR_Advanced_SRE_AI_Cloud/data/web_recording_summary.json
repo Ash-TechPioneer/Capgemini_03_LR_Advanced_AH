@@ -1,0 +1,494 @@
+{
+  "FilterHeaders": [
+    {
+      "Header": "x-goog-update-updater",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "x-goog-update-interactivity",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "x-goog-update-appid",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "x-goog-encode-response-if-executable",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "x-goog-api-key",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "x-client-data",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "user-agent",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "upgrade-insecure-requests",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "sec-fetch-site",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "sec-fetch-mode",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "sec-fetch-dest",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "origin",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "cache-control",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "accept-language",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "accept-encoding",
+      "IncludeInScript": false
+    },
+    {
+      "Header": "accept",
+      "IncludeInScript": false
+    }
+  ],
+  "FilterResources": [
+    {
+      "IsNonResource": true,
+      "type": "text/html"
+    },
+    {
+      "IsNonResource": false,
+      "type": "text/css"
+    },
+    {
+      "IsNonResource": false,
+      "type": "image/x-icon"
+    },
+    {
+      "IsNonResource": false,
+      "type": "image/gif"
+    },
+    {
+      "IsNonResource": false,
+      "type": "application/x-protobuf"
+    },
+    {
+      "IsNonResource": true,
+      "type": "application/json"
+    }
+  ],
+  "GeneralInfo": {
+    "BrowserVersion": "",
+    "IsWinInetMode": false,
+    "MaxUsedConnections": 11,
+    "RecordedBrowser": "c:\\program files (x86)\\micro focus\\loadrunner\\bin\\chrome\\chrome_proxy.exe",
+    "RecordingDate": "May-24-2026",
+    "RecordingDuration": 185250,
+    "RecordingMode": "N/A",
+    "RecordingTimeStamp": 1779617414,
+    "RecordingType": "Application",
+    "TotalBytesReceived": 161008,
+    "TotalBytesSent": 29811,
+    "TotalRequests": 37,
+    "UserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
+  },
+  "HostInfo": [
+    {
+      "DomainName": "googleapis.com",
+      "Domains": [
+        {
+          "HTTPVersion": "HTTP/1.1",
+          "IP": "[2404:6800:4000:1006::65]",
+          "IncludeInScript": true,
+          "Name": "update.googleapis.com",
+          "Port": 443,
+          "Requests": [
+            {
+              "CompressionType": "gzip",
+              "DataType": "application/json",
+              "DownloadTime": 485,
+              "EventId": 902,
+              "HttpStatus": 200,
+              "Size": 866,
+              "URL": "https://update.googleapis.com/service/update2/json?cup2key=12:Eo11mgF7kG8yg9GcLExK1Bt36lzkDFM5AGzSZbOJH-8&cup2hreq=328becd0e0a95d874f81e2425b6a46c54cba24f2059fe75c65d5481f67fd4090"
+            }
+          ],
+          "SSLCipher": "TLS_AES_256_GCM_SHA384",
+          "SSLVersion": "TLS1.3"
+        },
+        {
+          "HTTPVersion": "HTTP/1.1",
+          "IP": "[2001:4860:4802:38::223]",
+          "IncludeInScript": true,
+          "Name": "content-autofill.googleapis.com",
+          "Port": 443,
+          "Requests": [
+            {
+              "CompressionType": "gzip",
+              "DataType": "application/x-protobuf",
+              "DownloadTime": 156,
+              "EventId": 874,
+              "HttpStatus": 400,
+              "Size": 179,
+              "URL": "https://content-autofill.googleapis.com/v1/pages/ChVDaHJvbWUvMTA4LjAuNTM1OS4xMjUSEAnwFcH3GLWemhIFDQKP-2g=?alt=proto"
+            }
+          ],
+          "SSLCipher": "TLS_AES_256_GCM_SHA384",
+          "SSLVersion": "TLS1.3"
+        }
+      ],
+      "IncludeInScript": true
+    },
+    {
+      "DomainName": "44.204.253.187",
+      "Domains": [
+        {
+          "HTTPVersion": "HTTP/1.1",
+          "IP": "44.204.253.187",
+          "IncludeInScript": true,
+          "Name": "44.204.253.187",
+          "Port": 8080,
+          "Requests": [
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 250,
+              "EventId": 960,
+              "HttpStatus": 200,
+              "Size": 4644,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Catalog.action"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "",
+              "DownloadTime": 421,
+              "EventId": 957,
+              "HttpStatus": 302,
+              "Size": 0,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Account.action?signoff="
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 296,
+              "EventId": 950,
+              "HttpStatus": 200,
+              "Size": 4894,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Catalog.action"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 500,
+              "EventId": 947,
+              "HttpStatus": 200,
+              "Size": 5134,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Order.action?newOrder=&confirmed=true"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 484,
+              "EventId": 944,
+              "HttpStatus": 200,
+              "Size": 4435,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Order.action"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 828,
+              "EventId": 941,
+              "HttpStatus": 200,
+              "Size": 5284,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Order.action?newOrderForm="
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 265,
+              "EventId": 931,
+              "HttpStatus": 200,
+              "Size": 4565,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Cart.action"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 672,
+              "EventId": 928,
+              "HttpStatus": 200,
+              "Size": 4563,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Cart.action?addItemToCart=&workingItemId=EST-20"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 656,
+              "EventId": 922,
+              "HttpStatus": 200,
+              "Size": 4009,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Catalog.action?viewProduct=&productId=FI-FW-02"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 250,
+              "EventId": 917,
+              "HttpStatus": 200,
+              "Size": 12638,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/fish1.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 250,
+              "EventId": 914,
+              "HttpStatus": 200,
+              "Size": 13315,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/fish2.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 734,
+              "EventId": 912,
+              "HttpStatus": 200,
+              "Size": 3958,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Catalog.action"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 250,
+              "EventId": 892,
+              "HttpStatus": 200,
+              "Size": 6161,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/banner_dogs.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 250,
+              "EventId": 889,
+              "HttpStatus": 200,
+              "Size": 4881,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Catalog.action"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "",
+              "DownloadTime": 250,
+              "EventId": 887,
+              "HttpStatus": 302,
+              "Size": 0,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Account.action"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 407,
+              "EventId": 877,
+              "HttpStatus": 200,
+              "Size": 3738,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Account.action;jsessionid=52C5C5DECC2CD2F6DB13CC6BF1BDAF75?signonForm="
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 265,
+              "EventId": 867,
+              "HttpStatus": 200,
+              "Size": 471,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/birds_icon.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 250,
+              "EventId": 864,
+              "HttpStatus": 200,
+              "Size": 36097,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/splash.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 250,
+              "EventId": 862,
+              "HttpStatus": 200,
+              "Size": 669,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/reptiles_icon.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 235,
+              "EventId": 860,
+              "HttpStatus": 200,
+              "Size": 408,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/cats_icon.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 250,
+              "EventId": 858,
+              "HttpStatus": 200,
+              "Size": 468,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/dogs_icon.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 235,
+              "EventId": 856,
+              "HttpStatus": 200,
+              "Size": 439,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/fish_icon.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 250,
+              "EventId": 854,
+              "HttpStatus": 200,
+              "Size": 289,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/sm_cats.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 250,
+              "EventId": 852,
+              "HttpStatus": 200,
+              "Size": 251,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/sm_birds.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 266,
+              "EventId": 850,
+              "HttpStatus": 200,
+              "Size": 306,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/sm_dogs.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 250,
+              "EventId": 848,
+              "HttpStatus": 200,
+              "Size": 398,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/sm_reptiles.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 281,
+              "EventId": 842,
+              "HttpStatus": 200,
+              "Size": 271,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/sm_fish.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 312,
+              "EventId": 840,
+              "HttpStatus": 200,
+              "Size": 46,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/separator.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 265,
+              "EventId": 834,
+              "HttpStatus": 200,
+              "Size": 96,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/cart.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/gif",
+              "DownloadTime": 266,
+              "EventId": 831,
+              "HttpStatus": 200,
+              "Size": 3808,
+              "URL": "http://44.204.253.187:8080/jpetstore/images/logo-topbar.gif"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 390,
+              "EventId": 827,
+              "HttpStatus": 200,
+              "Size": 5260,
+              "URL": "http://44.204.253.187:8080/jpetstore/actions/Catalog.action"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "image/x-icon",
+              "DownloadTime": 250,
+              "EventId": 819,
+              "HttpStatus": 200,
+              "Size": 21630,
+              "URL": "http://44.204.253.187:8080/favicon.ico"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/css",
+              "DownloadTime": 250,
+              "EventId": 816,
+              "HttpStatus": 200,
+              "Size": 5681,
+              "URL": "http://44.204.253.187:8080/jpetstore/css/jpetstore.css"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "text/html",
+              "DownloadTime": 234,
+              "EventId": 814,
+              "HttpStatus": 200,
+              "Size": 1156,
+              "URL": "http://44.204.253.187:8080/jpetstore/"
+            },
+            {
+              "CompressionType": "",
+              "DataType": "",
+              "DownloadTime": 375,
+              "EventId": 807,
+              "HttpStatus": 302,
+              "Size": 0,
+              "URL": "http://44.204.253.187:8080/jpetstore"
+            }
+          ],
+          "SSLCipher": "None",
+          "SSLVersion": "None"
+        }
+      ],
+      "IncludeInScript": true
+    }
+  ],
+  "WebSocket": {
+    "IncludeInScript": false,
+    "IsScriptIncludeWebSocket": false
+  },
+  "NumberOfCorrelations": 14
+}

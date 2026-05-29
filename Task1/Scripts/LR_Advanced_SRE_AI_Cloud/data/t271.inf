@@ -1,0 +1,15 @@
+[t271]
+FileName1=t271.htm
+URL1=http://44.204.253.187:8080/jpetstore/actions/Catalog.action
+Total=3
+RequestHeaderFile=t271_RequestHeader.txt
+RequestBodyFile=t271_RequestBody.txt
+ResponseHeaderFile=t271_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_271.xml
+FileName2=t271_fish2.gif
+URL2=http://44.204.253.187:8080/jpetstore/images/fish2.gif
+FileName3=t271_fish1.gif
+URL3=http://44.204.253.187:8080/jpetstore/images/fish1.gif
+[ProtocolInfo]
+ProtocolId=QTWeb

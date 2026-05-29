@@ -1,0 +1,15 @@
+[t266]
+FileName1=t266.htm
+URL1=http://44.204.253.187:8080/jpetstore/
+Total=3
+RequestHeaderFile=t266_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t266_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_266.xml
+FileName2=t266_jpetstore.css
+URL2=http://44.204.253.187:8080/jpetstore/css/jpetstore.css
+FileName3=t266_favicon.ico
+URL3=http://44.204.253.187:8080/favicon.ico
+[ProtocolInfo]
+ProtocolId=QTWeb

@@ -1,0 +1,13 @@
+[t269]
+FileName1=t269.htm
+URL1=http://44.204.253.187:8080/jpetstore/actions/Catalog.action
+Total=2
+RequestHeaderFile=t269_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t269_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_269.xml
+FileName2=t269_banner_dogs.gif
+URL2=http://44.204.253.187:8080/jpetstore/images/banner_dogs.gif
+[ProtocolInfo]
+ProtocolId=QTWeb

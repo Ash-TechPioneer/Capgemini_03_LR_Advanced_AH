@@ -1,0 +1,11 @@
+[t133]
+FileName1=t133.json
+URL1=https://update.googleapis.com/service/update2/json?cup2key=12:SbDQ6ssSTHI4ZTk7FJ3UMLPN1VOw-1rwxkUULqUR1is&cup2hreq=e7f189575f02f43b8eef27b438a91637c0fe71ff8074428f63c9b0e533b27910
+Total=1
+RequestHeaderFile=t133_RequestHeader.txt
+RequestBodyFile=t133_RequestBody.txt
+ResponseHeaderFile=t133_ResponseHeader.txt
+ContentType=application/json
+SnapshotXmlFile=snapshot_133.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

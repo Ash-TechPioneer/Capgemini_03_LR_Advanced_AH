@@ -1,0 +1,11 @@
+[t195]
+FileName1=t195.json
+URL1=https://update.googleapis.com/service/update2/json?cup2key=12:ki8PaH1yXLM1k3XwcxQRcL02rwLW0Cp-2agSyZmSZtQ&cup2hreq=af19e8d66162f1122433e712811ebc00698a43bff682ec3677919ab3e9b8bc94
+Total=1
+RequestHeaderFile=t195_RequestHeader.txt
+RequestBodyFile=t195_RequestBody.txt
+ResponseHeaderFile=t195_ResponseHeader.txt
+ContentType=application/json
+SnapshotXmlFile=snapshot_195.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

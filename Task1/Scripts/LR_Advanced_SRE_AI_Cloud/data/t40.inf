@@ -1,0 +1,13 @@
+[t40]
+FileName1=t40.txt
+URL1=http://localhost:8080/jpetstore/rb_bf32608msb?sc=2&ty=js&pv=4&ai=ea7c4b59f27d43eb&en=f4o018pw&cr=1779531483296&av=1.337.9&cy=event&bc=662623398&co=snappy&si=v_4_srv_3_sn_5D01BD0F4813D7A83E398742B6CC65D8_perc_100000_ol_0_mul_1_app-3Aea7c4b59f27d43eb_1&st=1779617480981&ss=1&qc=2674219104&end=1
+Total=2
+RequestHeaderFile=t40_RequestHeader.txt
+RequestBodyFile=t40_RequestBody.txt
+ResponseHeaderFile=t40_ResponseHeader.txt
+ContentType=text/plain
+SnapshotXmlFile=snapshot_40.xml
+FileName2=t40_banner_dogs.gif
+URL2=http://localhost:8080/jpetstore/images/banner_dogs.gif
+[ProtocolInfo]
+ProtocolId=QTWeb

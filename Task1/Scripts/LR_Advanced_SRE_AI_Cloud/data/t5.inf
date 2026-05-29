@@ -1,0 +1,11 @@
+[t5]
+FileName1=t5.htm
+URL1=http://localhost:8080/jpetstore/actions/Account.action;jsessionid=6741854FAAB5C7A2585933F7769CF7EB?signonForm=
+Total=1
+RequestHeaderFile=t5_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t5_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_5.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

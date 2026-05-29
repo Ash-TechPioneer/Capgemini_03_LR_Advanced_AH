@@ -1,0 +1,11 @@
+[t187]
+FileName1=t187.txt
+URL1=http://localhost:8080/jpetstore/rb_bf32608msb?type=js3&sn=v_4_srv_7_sn_E805BEEE0CE77C22F4D68765C7656C5F_perc_100000_ol_0_mul_1_app-3Aea7c4b59f27d43eb_1&svrid=7&flavor=post&vi=HMDBBDCBPRKMCFMCJFSHPWHIBMKMVMVC-0&modifiedSince=1779531483296&bp=3&app=ea7c4b59f27d43eb&crc=2910203818&en=f4o018pw&end=1
+Total=1
+RequestHeaderFile=t187_RequestHeader.txt
+RequestBodyFile=t187_RequestBody.txt
+ResponseHeaderFile=t187_ResponseHeader.txt
+ContentType=text/plain
+SnapshotXmlFile=snapshot_187.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

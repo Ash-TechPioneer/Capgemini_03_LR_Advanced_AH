@@ -1,0 +1,40 @@
+Performance Test Summary
+
+Application:
+JPetStore
+
+Test Type:
+Burst Load Validation
+
+Load Pattern:
+50 Virtual Users ramped up within 10 seconds
+
+Observations:
+
+* Application handled moderate load successfully.
+* Throughput increased during ramp-up period.
+* Response time increased slightly during peak load.
+* Few transaction failures occurred during chaos testing.
+* During server shutdown, throughput dropped significantly.
+* Failed transactions increased during outage.
+* After application restart, throughput recovered gradually.
+* Average response time remained near SLA threshold.
+* Error rate remained below 5 percent for most duration.
+* Running Vusers remained stable throughout execution.
+
+SLA Conditions:
+
+* Average Response Time < 800ms
+* Error Rate < 5%
+
+Chaos Engineering Results:
+
+* Server outage successfully simulated.
+* Recovery behavior observed successfully.
+* System stability restored after restart.
+
+Potential Concerns:
+
+* Response time spikes during peak traffic.
+* Temporary transaction failures during outage.
+* Performance degradation during recovery period.

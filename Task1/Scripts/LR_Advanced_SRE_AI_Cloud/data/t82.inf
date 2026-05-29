@@ -1,0 +1,11 @@
+[t82]
+FileName1=t82.txt
+URL1=http://localhost:8080/jpetstore/rb_bf32608msb?sc=5&ty=js&pv=4&ai=ea7c4b59f27d43eb&en=f4o018pw&cr=1779531483296&av=1.337.9&cy=event&bc=3808708356&co=snappy&si=v_4_srv_8_sn_E7FEF14A0C17A8117E5467850A0EF778_perc_100000_ol_0_mul_1_app-3Aea7c4b59f27d43eb_1&st=1779617660717&ss=0&qc=833229574&end=1
+Total=1
+RequestHeaderFile=t82_RequestHeader.txt
+RequestBodyFile=t82_RequestBody.txt
+ResponseHeaderFile=t82_ResponseHeader.txt
+ContentType=text/plain
+SnapshotXmlFile=snapshot_82.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

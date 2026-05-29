@@ -1,0 +1,7 @@
+"$a=1%7C6%7C_event_%7C1779617462873%7C_wv_%7CAAI%7C1%7CfIS%7C7870%7CfID%7C8$rId=RID_-1265893754"
+"$rpId=920901374$domR=1779617454366$tvn=%2Fjpetstore%2Factions%2FAccount.action$tvt=17796174541"
+"91$tvm=i1%3Bk0%3Bh0$tvtrg=1$w=1536$h=842$sw=1536$sh=960$ni=slow-2g|0.15$egf=1589PRTUX$url=http"
+"%3A%2F%2Flocalhost%3A8080%2Fjpetstore%2Factions%2FAccount.action$title=JPetStore%20Demo$latC=0"
+"$app=ea7c4b59f27d43eb$vi=QIWACVSKQPMHPRWSKHFFFPLFWOWCHHOS-0$fId=17454315_956$v=103372605041127"
+"23$vID=177961743151127VGRDTKFRJ1A3FQ152VC5B6JJ2JQUV1$rf=http%3A%2F%2Flocalhost%3A8080%2Fjpetst"
+"ore%2Factions%2FAccount.action$time=1779617464895"

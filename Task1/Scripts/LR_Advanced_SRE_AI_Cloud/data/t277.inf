@@ -1,0 +1,11 @@
+[t277]
+FileName1=t277.htm
+URL1=http://44.204.253.187:8080/jpetstore/actions/Order.action?newOrder=&confirmed=true
+Total=1
+RequestHeaderFile=t277_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t277_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_277.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-ID:\Load Runner\Vuser\Scripts\LR_Advanced_SRE_AI_Cloud
+-IC:\Program Files (x86)\Micro Focus\LoadRunner\include
+-ed:\load runner\vuser\scripts\lr_advanced_sre_ai_cloud\\logfile.log
+d:\load runner\vuser\scripts\lr_advanced_sre_ai_cloud\\combined_LR_Advanced_SRE_AI_Cloud.c
+d:\load runner\vuser\scripts\lr_advanced_sre_ai_cloud\\pre_cci.c

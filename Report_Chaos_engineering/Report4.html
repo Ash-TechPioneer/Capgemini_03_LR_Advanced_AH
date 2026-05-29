@@ -1,0 +1,383 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<html>
+
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=UTF-8">
+		<title></title>
+		<link href="Properties.css" rel="stylesheet" media="screen">
+		<link href="adv_properties.css" rel="stylesheet" media="screen">
+		<csactions>
+			<csaction name="BC43C8C88" class="Goto Link" type="onevent" val0="Report4.csv" val1="" urlparams="1"></csaction>
+		</csactions>
+		<script src="jquery.min.js"></script>
+		<script type="text/javascript" src="JSFunctions.js"></script>
+		<script src="highcharts.js"></script>
+		<script src="data.js"></script>
+		<csscriptdict>
+			<script type="text/javascript" src="CSScriptDict.js"></script>
+		</csscriptdict>
+		<csactiondict>
+			<script type="text/javascript">
+				CSAct[/*CMP*/ 'BC43C8C88'] = new Array(CSGotoLink,/*URL*/ 'Report4.csv','');
+			</script>
+		</csactiondict>
+		<script type="text/javascript" src="translation-resources-html_de.js"></script>
+		<script type="text/javascript" src="translation-resources-html_es.js"></script>
+		<script type="text/javascript" src="translation-resources-html_fr.js"></script>
+		<script type="text/javascript" src="translation-resources-html_it.js"></script>
+		<script type="text/javascript" src="translation-resources-html_ja.js"></script>
+		<script type="text/javascript" src="translation-resources-html_ko.js"></script>
+		<script type="text/javascript" src="translation-resources-html_ru.js"></script>
+		<script type="text/javascript" src="translation-resources-html_zh_CN.js"></script>
+		<script type="text/javascript" src="translation-engine.js"></script>
+	</head> 
+	<body class="main graph-page">
+		<table width="100%" border="0" cellspacing="0" cellpadding="0">
+			<tr>
+				<td class="sp_10px_row"></td>
+			</tr>
+			<tr>
+				<td>
+					<table cols="2" width="100%" height="20" border="0" cellpadding="0" cellspacing="0">
+						<tr>
+	
+<td class="header_page">Average Transaction Response Time</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td class="sp_10px_row"></td>
+			</tr>
+			<tr>
+				<td>
+					<table width="100%" border="0" cellspacing="0" cellpadding="0">
+						<tr>
+							<td>
+								<table class="TableSummary" summary="Graph Summary Table">
+		<tr>
+									<tr class="LraFilters">
+									<td class="text_graph_page" id="LraFilters key">
+									    <font class="header_key">Filters:</font>
+									</td>
+									<td class="text_graph_page" id="LraFilters val">
+									    <font class="header_value">Transaction End Status = (Pass), (do not Include Think Time)</font>
+									</td>
+									</tr>
+		<tr>
+									<tr class="LraGranularity">
+									<td class="text_graph_page" id="LraGranularity key">
+									    <font class="header_key">Granularity:</font>
+									</td>
+									<td class="text_graph_page" id="LraGranularity val">
+									    <font class="header_value"> 8 Seconds</font>
+									</td>
+									</tr>
+								</table>
+							</td>
+							<td align="right" valign="top" width="180">
+								<table border="0" cellspacing="0" cellpadding="0">
+									<tr>
+										<td>Open in Excel</td>
+										<td>&nbsp;&nbsp;</td>
+										<td><button class="bu_toexcel" onclick="CSAction(new Array(/*CMP*/'BC43C8C88'));" name="buttonName" type="button" csclick="BC43C8C88">&nbsp;</button></td>
+									</tr>
+								</table>
+							</td>
+						</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td class="sp_10px_row"></td>
+			</tr>
+			<tr>
+				<td>
+					<div class="pane_full" style="display:none">
+			<tr>
+				<td>
+					<div id="graphContainer" class="pane_full graph">Average Transaction Response Time</div>
+					<div id="xAxisTitle" class="data_tags">Elapsed scenario time mm:ss</div>
+					<div id="yAxisTitle" class="data_tags">Average Response Time (seconds)</div>
+					<div id="yRightAxisTitle" class="data_tags"></div>
+					<div id="Type" class="data_tags">line</div>
+					<div id="timeBasedLinearGraph" class="data_tags"></div>
+					<div id="overlayType" class="data_tags">Simple</div>
+				</td>
+			</tr>
+			<tr>
+				<td class="sp_10px_row"></td>
+			</tr>
+<div class="GraphData" id="GraphSeriesData">
+<table class="GraphData" id="Values_0" title="Action_Transaction" axis="0" stairs="false" timeBased="true">
+<tr>
+<td>344</td><td>48.02777259</td>
+</tr>
+</table>
+<table class="GraphData" id="Values_1" title="T01_Login" axis="0" stairs="false" timeBased="true">
+<tr>
+<td>216</td><td>1.74651221</td>
+</tr>
+</table>
+<table class="GraphData" id="Values_2" title="T02_Search" axis="0" stairs="false" timeBased="true">
+<tr>
+<td>264</td><td>2.95013057</td>
+</tr>
+</table>
+<table class="GraphData" id="Values_3" title="T03_AddToCart" axis="0" stairs="false" timeBased="true">
+<tr>
+<td>296</td><td>1.52524871</td>
+</tr>
+</table>
+<table class="GraphData" id="Values_4" title="T04_Checkout" axis="0" stairs="false" timeBased="true">
+<tr>
+<td>344</td><td>7.6119509</td>
+</tr>
+</table>
+<table class="GraphData" id="Values_5" title="T05_SignOut" axis="0" stairs="false" timeBased="true">
+<tr>
+<td>344</td><td>0.0448811</td>
+</tr>
+</table>
+<table class="GraphData" id="Values_6" title="vuser_end_Transaction" axis="0" stairs="false" timeBased="true">
+<tr>
+<td>344</td><td>0.00014543</td>
+</tr>
+</table>
+<table class="GraphData" id="Values_7" title="vuser_init_Transaction" axis="0" stairs="false" timeBased="true">
+<tr>
+<td>0</td><td>0.02553605</td>
+</tr>
+</table>
+</div>
+<div id="SeriesCount">8</div>
+
+			<tr>
+				<td>
+					<div class="pane_full">
+<table width="100%" class="legendTable">
+<tr class="legendHeader">
+<td class="color_header">
+Color
+</td>
+<td>
+Scale
+</td>
+<td>
+Measurement
+</td>
+<td>
+Minimum
+</td>
+<td>
+Average
+</td>
+<td>
+Maximum
+</td>
+<td>
+Std. Deviation
+</td>
+</tr>
+<tr class="legendRow">
+<td>
+<div class="color_circle" id="color_0" style="background-color: #2C9B82;"></div>
+</td>
+<td>
+1
+</td>
+<td>
+Action_Transaction
+</td>
+<td>
+48.028
+</td>
+<td>
+48.028
+</td>
+<td>
+48.028
+</td>
+<td>
+0.001
+</td>
+</tr>
+<tr class="legendRow">
+<td>
+<div class="color_circle" id="color_1" style="background-color: #D74141;"></div>
+</td>
+<td>
+1
+</td>
+<td>
+T01_Login
+</td>
+<td>
+1.579
+</td>
+<td>
+1.747
+</td>
+<td>
+2.050
+</td>
+<td>
+0.083
+</td>
+</tr>
+<tr class="legendRow">
+<td>
+<div class="color_circle" id="color_2" style="background-color: #F5C500;"></div>
+</td>
+<td>
+1
+</td>
+<td>
+T02_Search
+</td>
+<td>
+2.689
+</td>
+<td>
+2.950
+</td>
+<td>
+3.175
+</td>
+<td>
+0.084
+</td>
+</tr>
+<tr class="legendRow">
+<td>
+<div class="color_circle" id="color_3" style="background-color: #2087C9;"></div>
+</td>
+<td>
+1
+</td>
+<td>
+T03_AddToCart
+</td>
+<td>
+1.084
+</td>
+<td>
+1.525
+</td>
+<td>
+2.115
+</td>
+<td>
+0.235
+</td>
+</tr>
+<tr class="legendRow">
+<td>
+<div class="color_circle" id="color_4" style="background-color: #66C2CC;"></div>
+</td>
+<td>
+1
+</td>
+<td>
+T04_Checkout
+</td>
+<td>
+7.612
+</td>
+<td>
+7.612
+</td>
+<td>
+7.612
+</td>
+<td>
+0.000
+</td>
+</tr>
+<tr class="legendRow">
+<td>
+<div class="color_circle" id="color_5" style="background-color: #A44B6D;"></div>
+</td>
+<td>
+1
+</td>
+<td>
+T05_SignOut
+</td>
+<td>
+0.045
+</td>
+<td>
+0.045
+</td>
+<td>
+0.045
+</td>
+<td>
+0.000
+</td>
+</tr>
+<tr class="legendRow">
+<td>
+<div class="color_circle" id="color_6" style="background-color: #FF7345;"></div>
+</td>
+<td>
+1
+</td>
+<td>
+vuser_end_Transaction
+</td>
+<td>
+0.000
+</td>
+<td>
+0.000
+</td>
+<td>
+0.000
+</td>
+<td>
+0.000
+</td>
+</tr>
+<tr class="legendRow">
+<td>
+<div class="color_circle" id="color_7" style="background-color: #E3E55C;"></div>
+</td>
+<td>
+1
+</td>
+<td>
+vuser_init_Transaction
+</td>
+<td>
+0.015
+</td>
+<td>
+0.026
+</td>
+<td>
+0.044
+</td>
+<td>
+0.008
+</td>
+</tr>
+</table>
+
+					</div>
+				</td>
+			</tr>
+			<tr>
+				<td class="sp_10px_row"></td>
+			</tr>
+			<tr>
+				<td></td>
+			</tr>
+			<tr>
+				<td></td>
+			</tr>
+		</table>
+	</body>
+</html>

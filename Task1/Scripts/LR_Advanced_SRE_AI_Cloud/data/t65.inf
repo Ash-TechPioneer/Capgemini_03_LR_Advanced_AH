@@ -1,0 +1,11 @@
+[t65]
+FileName1=t65.json
+URL1=https://update.googleapis.com/service/update2/json?cup2key=12:wKx_fG4nsOEA4cxMg8RUaHkXkt3DHH80h9cuBDOLrxo&cup2hreq=749cb3e5f176f78fcbbec809609f83aa3d8c9f3481c08d94c115d605503766c9
+Total=1
+RequestHeaderFile=t65_RequestHeader.txt
+RequestBodyFile=t65_RequestBody.txt
+ResponseHeaderFile=t65_ResponseHeader.txt
+ContentType=application/json
+SnapshotXmlFile=snapshot_65.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

@@ -1,0 +1,11 @@
+[t166]
+FileName1=t166.htm
+URL1=http://localhost:8080/jpetstore/actions/Order.action?newOrderForm=
+Total=1
+RequestHeaderFile=t166_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t166_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_166.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

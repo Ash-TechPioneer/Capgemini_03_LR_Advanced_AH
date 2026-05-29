@@ -1,0 +1,13 @@
+HTTP/1.1 200 
+Set-Cookie: dtCookief4o018pw=v_4_srv_8_sn_E7FEF14A0C17A8117E5467850A0EF778_perc_100000_ol_0_mul_1_app-3Aea7c4b59f27d43eb_1; Path=/
+X-OneAgent-JS-Injection: true
+Server-Timing: dtTrId;desc="617740ad6e9808ad725303aa4adf903f", dtSInfo;desc="0"
+Server-Timing: dtRpid;desc="166069176"
+Set-Cookie: JSESSIONID=31609AB5B1C93C91DF912F55955F43EE; Path=/jpetstore; HttpOnly
+Content-Type: text/html;charset=UTF-8
+Content-Language: en-IN
+Content-Length: 6157
+Date: Sun, 24 May 2026 10:12:44 GMT
+Keep-Alive: timeout=20
+Connection: keep-alive
+

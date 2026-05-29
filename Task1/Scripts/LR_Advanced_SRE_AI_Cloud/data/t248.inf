@@ -1,0 +1,11 @@
+[t248]
+FileName1=t248.htm
+URL1=http://localhost:8080/jpetstore/actions/Order.action
+Total=1
+RequestHeaderFile=t248_RequestHeader.txt
+RequestBodyFile=t248_RequestBody.txt
+ResponseHeaderFile=t248_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_248.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

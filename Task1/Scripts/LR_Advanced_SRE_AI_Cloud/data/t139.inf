@@ -1,0 +1,11 @@
+[t139]
+FileName1=t139.htm
+URL1=http://localhost:8080/jpetstore/actions/Catalog.action;jsessionid=108036B7A48395F33D5EBEC289FFFC80?viewCategory=&categoryId=FISH
+Total=1
+RequestHeaderFile=t139_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t139_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_139.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

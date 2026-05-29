@@ -1,0 +1,11 @@
+[t264]
+FileName1=t264.txt
+URL1=http://localhost:8080/jpetstore/rb_bf32608msb?sc=5&ty=js&pv=4&ai=ea7c4b59f27d43eb&en=f4o018pw&cr=1779531483296&av=1.337.9&cy=event&bc=2166862723&co=snappy&si=v_4_srv_7_sn_E805BEEE0CE77C22F4D68765C7656C5F_perc_100000_ol_0_mul_1_app-3Aea7c4b59f27d43eb_1&st=1779691979140&ss=0&qc=1257503080&end=1
+Total=1
+RequestHeaderFile=t264_RequestHeader.txt
+RequestBodyFile=t264_RequestBody.txt
+ResponseHeaderFile=t264_ResponseHeader.txt
+ContentType=text/plain
+SnapshotXmlFile=snapshot_264.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

@@ -1,0 +1,39 @@
+Application: JPetStore
+
+Performance Test Type:
+Burst Load Validation with Chaos Engineering
+
+Load Details:
+
+* 50 Virtual Users
+* Ramp-up within 10 seconds
+
+Observed Metrics:
+
+* Average response time increased during peak load
+* Throughput dropped during server outage
+* Failed transactions increased during chaos injection
+* Recovery time observed after restart
+* CPU utilization likely increased during burst traffic
+* Temporary response-time spikes observed
+* Some requests failed during recovery window
+
+SLA Results:
+
+* Response time near 800ms threshold
+* Error rate remained mostly below 5%
+
+Potential Bottlenecks:
+
+* Application thread saturation
+* Database connection delays
+* Resource contention during peak load
+* Slow recovery after outage
+
+Optimization Goals:
+
+* Improve response time
+* Improve resilience
+* Reduce transaction failures
+* Improve recovery speed
+* Enhance scalability

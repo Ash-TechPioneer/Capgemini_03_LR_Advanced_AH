@@ -1,0 +1,9 @@
+HTTP/1.1 200 
+Set-Cookie: JSESSIONID=7D37758B1685AFF9C1F3A28F561F7C23; Path=/jpetstore; HttpOnly
+Content-Type: text/html;charset=UTF-8
+Content-Language: en
+Content-Length: 4644
+Date: Mon, 25 May 2026 08:14:48 GMT
+Keep-Alive: timeout=20
+Connection: keep-alive
+

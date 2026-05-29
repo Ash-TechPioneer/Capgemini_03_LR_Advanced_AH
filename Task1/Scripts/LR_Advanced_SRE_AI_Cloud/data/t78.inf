@@ -1,0 +1,11 @@
+[t78]
+FileName1=t78.htm
+URL1=http://localhost:8080/jpetstore/actions/Catalog.action?viewItem=&itemId=EST-6
+Total=1
+RequestHeaderFile=t78_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t78_ResponseHeader.txt
+ContentType=text/html
+SnapshotXmlFile=snapshot_78.xml
+[ProtocolInfo]
+ProtocolId=QTWeb

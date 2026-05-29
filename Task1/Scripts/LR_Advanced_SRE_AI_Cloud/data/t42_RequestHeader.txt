@@ -1,0 +1,14 @@
+POST /service/update2/json?cup2key=12:DT2EuEkBs7gB2HQPxuEPnNkdYtAdXqBaInaLb0lyhwQ&cup2hreq=a0c4a415aeda49e23716ea6447da7b3971bf9c2752fd9662539b25d4d27660ea HTTP/1.1
+Host: update.googleapis.com
+Connection: keep-alive
+Content-Length: 7799
+X-Goog-Update-AppId: hnimpnehoodheedghdeeijklkeaacbdc,gcmjkmgdlgnkkcocmoeiminaijmmjnii,lmelglejhemejginpboagddgdfbepgmp,llkgjffcdpffmhiakmfcdcblohccpfmo,giekcmmlnklenlaomppkphknjmnnpneh,gonpemdgkjcecdgbnaabipppbmgfggbe,kiabhabjdbkjdpjbpigfodbdjmbglcoo,hfnkpimlhhgieaddgfemjhofmfblmnib,obedbbhbpmojnkanicioggnmelmoomoc,efniojlnjndmcbiieegkicadnoecjjef,jamhcnnkihinmdlkakkaopbjbbcngflc,jflookgnkcckhobaglndicnbbgbonegd,ggkkehgbnfjpeggfpleeakpidbkibbmn,laoigpblnllgcgjnjnllmfolckpjlhki,dhlpobdgcjafebgbbhjdnapejmpkgiie,khaoiebndkojlmppeemjhbpbandiljpe,imefjhfbkmcmebodilednhmaccmincoa,ojhpjlocmbogdgmfpkhlaaeamibhnphh,dnhnnofocefcglhjeigmkhcgfoaipbaa,eeigpngbgcognadeebkilcpcaedhellh
+X-Goog-Update-Interactivity: bg
+X-Goog-Update-Updater: chromium-108.0.5359.125
+Content-Type: application/json
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: empty
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br
+
